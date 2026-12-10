@@ -76,7 +76,7 @@ Speed: 10
 Status: Waiting
 ...
 
-👥 Team Collaboration
+##👥 Team Collaboration
 This project is developed collaboratively using GitHub.
 
 Contribution workflow:
@@ -85,7 +85,7 @@ Contribution workflow:
 3. Push your branch and open a Pull Request.
 4. Wait for a teammate to review before merging.
 
-📌 Project Status
+##📌 Project Status
 🚧 Currently under development.
 
 Completed
@@ -101,8 +101,6 @@ In Progress / Planned
 • ☐︎ Declare the winner when a car reaches the finish line
 • ☐︎ Show the final ranking
 
-👤 Team
+##👤 Team
 • Add your team member names here
 
-📄 License
-Add a license here (for example, MIT) or remove this section if not needed.
