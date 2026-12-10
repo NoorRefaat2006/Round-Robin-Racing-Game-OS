@@ -83,12 +83,17 @@ Currently under development.
 • ☑︎ Time Quantum input with validation
 
 ## In Progress / Planned
-• ☐︎ Implement the race loop (Round Robin scheduling)
-• ☐︎ Run each car in its own thread using Pthreads
-• ☐︎ Update position and status during the race
-• ☐︎ Protect shared data with a mutex
-• ☐︎ Declare the winner when a car reaches the finish line
-• ☐︎ Show the final ranking
+• ☐︎ Create one thread for each car.
+• ☐︎ Implement the Round-Robin scheduling algorithm.
+• ☐︎ Allow each car to move only during its assigned turn.
+• ☐︎ Update car positions and statuses during the race.
+• ☐︎ Protect shared data using a mutex.
+• ☐︎ Coordinate car threads using synchronization mechanisms.
+• ☐︎ Skip finished cars in subsequent rounds.
+• ☐︎ Declare the winner when a car reaches the finish line.
+• ☐︎ Display the finishing order and final positions.
+• ☐︎ Join all threads and release synchronization resources.
+• ☐︎ Test the program according to the required test cases.
 
 ##  Team
 1. Noor Refaat 24100656
