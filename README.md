@@ -1,5 +1,3 @@
-# Round-Robin-Racing-Game-OS
-
 #  Round Robin Racing Game
 
 ##  Project Description
