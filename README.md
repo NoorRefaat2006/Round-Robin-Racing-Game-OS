@@ -1,8 +1,8 @@
 # Round-Robin-Racing-Game-OS
 
-# 🏎️ Round Robin Racing Game
+#  Round Robin Racing Game
 
-## 📌 Project Description
+##  Project Description
 
 Round Robin Racing Game is a C programming project that simulates a car racing system using the Round Robin Scheduling Algorithm.
 
@@ -10,7 +10,7 @@ The project represents each car as a process that takes turns running according 
 
 —
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the Round Robin Scheduling Algorithm.
 - Apply process scheduling concepts to a racing simulation.
@@ -19,7 +19,7 @@ The project represents each car as a process that takes turns running according 
 
 —
 
-## 🚗 Current Features
+##  Current Features
 
 - Initialize six different cars.
 - Store each car's ID, name, position, speed, and status.
@@ -29,7 +29,7 @@ The project represents each car as a process that takes turns running according 
 
 —
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Programming Language: C
 - Library: POSIX Threads (Pthreads)
@@ -37,7 +37,7 @@ The project represents each car as a process that takes turns running according 
 
 —
 
-## 📂 Project Structure
+##  Project Structure
 
 Round-Robin-Racing-Game/
 │
@@ -47,7 +47,7 @@ Round-Robin-Racing-Game/
 └── README.md
 —
 
-## ⚙️ How to Run
+##  How to Run
 
 ### Compile
 
@@ -77,15 +77,15 @@ Status: Waiting
 ...
 
 ```
-###📌 Project Status
-🚧 Currently under development.
+##  Project Status
+Currently under development.
 
-###Completed
+## Completed
 • ☑︎ Car initialization
 • ☑︎ Car information display
 • ☑︎ Time Quantum input with validation
 
-###In Progress / Planned
+## In Progress / Planned
 • ☐︎ Implement the race loop (Round Robin scheduling)
 • ☐︎ Run each car in its own thread using Pthreads
 • ☐︎ Update position and status during the race
@@ -93,6 +93,13 @@ Status: Waiting
 • ☐︎ Declare the winner when a car reaches the finish line
 • ☐︎ Show the final ranking
 
-###👤 Team
-• Add your team member names here
+##  Team
+1. Noor Refaat 24100656
+2. Salma Walid 24100562
+3. Rahma Ahmed 24100542
+4. Heba Mohamed 2410066O
+5. yomna Ayman 24100670
+6. Malak Mahmoud 24100643
+
+
 
