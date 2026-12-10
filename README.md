@@ -6,7 +6,7 @@ Round Robin Racing Game is a C programming project that simulates a car racing s
 
 The project represents each car as a process that takes turns running according to a specific Time Quantum (in milliseconds).
 
-—
+
 
 ## Project Objectives
 
@@ -15,7 +15,6 @@ The project represents each car as a process that takes turns running according 
 - Use C programming concepts such as structures, functions, and arrays.
 - Explore multithreading using POSIX Threads (Pthreads).
 
-—
 
 ##  Current Features
 
@@ -25,7 +24,7 @@ The project represents each car as a process that takes turns running according 
 - Allow the user to enter a Time Quantum.
 - Validate the Time Quantum input.
 
-—
+
 
 ## Technologies Used
 
@@ -33,17 +32,17 @@ The project represents each car as a process that takes turns running according 
 - Library: POSIX Threads (Pthreads)
 - Version Control: Git & GitHub
 
-—
+
 
 ##  Project Structure
 
 Round-Robin-Racing-Game/
-│
+```txt
 ├── main.c # Entry point and race configuration output
 ├── car.c # Car initialization, display functions, and Time Quantum input
 ├── car.h # Car structure, status definitions, constants, and function declarations
 └── README.md
-—
+
 
 ##  How to Run
 
