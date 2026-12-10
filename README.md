@@ -96,12 +96,17 @@ Currently under development.
 • ☐︎ Test the program according to the required test cases.
 
 ##  Team
-1. Noor Refaat 24100656
-2. Salma Walid 24100562
-3. Rahma Ahmed 24100542
-4. Heba Mohamed 24100660
-5. yomna Ayman 24100670
-6. Malak Mahmoud 24100643
+
+|Member|Name|GitHub|Work package|
+|-|-|-|-|
+|1|*Noor Refaat*|*@NoorRefaat2006*| Car Stractuer and Initialization|
+|2|*Salma Waleed*|*@SalmaWaleed-28*| Car Threads|
+|3|*Rahma Ahmed*|*@ra3944944-crypto*| Round-Robin Scheduler|
+|4|*Heba Mohammed*|*@heba-mansour6*| Synchronization|
+|5|*Yomna Ayman*|*@yomna-0*| Race Display and Results|
+|6|*Malak Mahmoud*|*@malakmahmoud0006-cell*| Testing and Integration|
+
+
 
 
 
