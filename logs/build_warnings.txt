@@ -1,0 +1,43 @@
+src/car.c: In function 'initializeCars':
+src/car.c:9:5: warning: missing initializer for field 'thread' of 'Car' [-Wmissing-field-initializers]
+    9 |     cars[0] = (Car){1, "BMW", 0, 10, WAITING};
+      |     ^~~~
+In file included from src/car.c:4:
+src/car.h:24:15: note: 'thread' declared here
+   24 |     pthread_t thread;
+      |               ^~~~~~
+src/car.c:10:5: warning: missing initializer for field 'thread' of 'Car' [-Wmissing-field-initializers]
+   10 |     cars[1] = (Car){2, "Mercedes", 0, 12, WAITING};
+      |     ^~~~
+In file included from src/car.c:4:
+src/car.h:24:15: note: 'thread' declared here
+   24 |     pthread_t thread;
+      |               ^~~~~~
+src/car.c:11:5: warning: missing initializer for field 'thread' of 'Car' [-Wmissing-field-initializers]
+   11 |     cars[2] = (Car){3, "Ferrari", 0, 15, WAITING};
+      |     ^~~~
+In file included from src/car.c:4:
+src/car.h:24:15: note: 'thread' declared here
+   24 |     pthread_t thread;
+      |               ^~~~~~
+src/car.c:12:5: warning: missing initializer for field 'thread' of 'Car' [-Wmissing-field-initializers]
+   12 |     cars[3] = (Car){4, "Lamborghini", 0, 18, WAITING};
+      |     ^~~~
+In file included from src/car.c:4:
+src/car.h:24:15: note: 'thread' declared here
+   24 |     pthread_t thread;
+      |               ^~~~~~
+src/car.c:13:5: warning: missing initializer for field 'thread' of 'Car' [-Wmissing-field-initializers]
+   13 |     cars[4] = (Car){5, "Porsche", 0, 20, WAITING};
+      |     ^~~~
+In file included from src/car.c:4:
+src/car.h:24:15: note: 'thread' declared here
+   24 |     pthread_t thread;
+      |               ^~~~~~
+src/car.c:14:5: warning: missing initializer for field 'thread' of 'Car' [-Wmissing-field-initializers]
+   14 |     cars[5] = (Car){6, "McLaren", 0, 22, WAITING};
+      |     ^~~~
+In file included from src/car.c:4:
+src/car.h:24:15: note: 'thread' declared here
+   24 |     pthread_t thread;
+      |               ^~~~~~
