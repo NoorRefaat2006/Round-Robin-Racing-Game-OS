@@ -1,1 +1,1 @@
-Course deliverables
+**Course deliverables**
