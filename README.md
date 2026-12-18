@@ -81,13 +81,15 @@ Each car is represented by its own thread. A scheduler (the main thread) gives e
 
 ```text
 Round-Robin-Racing-Game/
-├── main.c        # Entry point: setup, creates threads, runs the scheduler
-├── car.c         # Car initialization, display, Time Quantum input, car threads
-├── car.h         # Car structure, race state, constants, and function declarations
-├── scheduler.c   # Round Robin scheduler (runScheduler)
-├── scheduler.h   # Scheduler declaration
-├── display.c     # Live race display, winner announcement, finishing order (Member 5)
-├── display.h     # Display module declarations
+├── src/
+│   ├── main.c        # Entry point: setup, creates threads, runs the scheduler
+│   ├── car.c         # Car initialization, display, Time Quantum input, car threads
+│   ├── car.h         # Car structure, race state, constants, and function declarations
+│   ├── scheduler.c   # Round Robin scheduler (runScheduler)
+│   ├── scheduler.h   # Scheduler declaration
+│   ├── display.c     # Live race display, winner announcement, finishing order (Member 5)
+│   └── display.h     # Display module declarations
+├── docs/         # Course report (PDF and DOCX) and the presentation
 ├── TESTING-EVIDENCE.md  # The six integration test cases, with captured output (Member 6)
 ├── screenshots/  # Terminal screenshots of the tests
 └── README.md
@@ -134,9 +136,9 @@ At a quantum of 1000 ms, BMW (speed 10) moves 10 units per turn and McLaren (spe
 ### Compile
 
 ```bash
-gcc -Wall -Wextra -pthread main.c car.c scheduler.c display.c -o racing_game
+gcc -Wall -Wextra -pthread src/main.c src/car.c src/scheduler.c src/display.c -o racing_game
 # or, to pick up every source file in the folder:
-gcc -Wall -Wextra -pthread *.c -o racing_game
+gcc -Wall -Wextra -pthread src/*.c -o racing_game
 ```
 
 ### Run
