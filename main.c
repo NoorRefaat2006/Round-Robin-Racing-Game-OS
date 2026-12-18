@@ -4,6 +4,7 @@
 
 #include "car.h"
 #include "scheduler.h"
+#include "display.h"
 
 int main() {
 
@@ -65,24 +66,8 @@ int main() {
     /* Wait for successfully created threads */
     joinCarThreads(cars, createdCount);
 
-    /* Display finishing order */
-    printf("\n================================\n");
-    printf("          FINISHING ORDER\n");
-    printf("================================\n");
-
-    if (race.finishCount == 0) {
-
-        printf("No cars finished the race.\n");
-
-    } else {
-
-        for (int i = 0; i < race.finishCount; i++) {
-
-            printf("%d. Car ID: %d\n",
-                   i + 1,
-                   race.finishOrder[i]);
-        }
-    }
+    /* Display finishing order, winner and results summary */
+    displayFinalResults(cars);
 
     /* Destroy synchronization objects */
     destroyRaceState();

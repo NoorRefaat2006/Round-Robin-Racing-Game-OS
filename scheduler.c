@@ -2,6 +2,7 @@
 #include <stdio.h>
 #include "car.h"
 #include "scheduler.h"
+#include "display.h"
 
 void runScheduler(Car cars[]) {
 
@@ -43,14 +44,12 @@ void runScheduler(Car cars[]) {
                 pthread_cond_wait(&race.doneCond, &race.mutex);
             }
 
-            printf("Cycle %d | Turn %3d | %-12s -> position %.1f\n",
-                   cycle, turn, cars[i].name, cars[i].position);
+            displayTurn(cycle, turn, cars, i);
 
             if (cars[i].status == FINISHED &&
                 race.finishCount == 1) {
 
-                printf("\n>>> WINNER: %s reached the finish line! <<<\n",
-                       cars[i].name);
+                displayWinner(cars);
             }
 
             pthread_mutex_unlock(&race.mutex);
