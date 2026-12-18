@@ -383,8 +383,6 @@ The same thirteen checks pass for quanta 100, 250, 500, 2000, 5000 and 10000.
 |---|---|
 | `TESTING-EVIDENCE.md` | This document |
 | `README.md` | Updated README for the repository (extends the existing one) |
-| `README-changes.diff` | The exact change made to the README |
-| `REPORT-section.md` | Short report text: testing, shared variables, synchronization |
 | `screenshots/01_normal_race_cycle1.png` | Race in progress, first cycle, quantum 1000 |
 | `screenshots/02_winner_moment.png` | The turn Porsche reaches the finish line and the winner announcement |
 | `screenshots/03_final_results.png` | Finishing order, winner, termination line |
