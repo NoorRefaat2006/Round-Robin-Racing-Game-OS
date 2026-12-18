@@ -1,0 +1,17 @@
+PASS  quantum parsed from output  [1000.0]
+PASS  turn numbers are consecutive from 1  [count=42]
+PASS  cyclic turn order (car ids ascend 1..6 inside each cycle)
+PASS  cycles are numbered 1..N with no gaps  [10 cycles]
+PASS  position delta per turn == speed * quantum / 1000
+PASS  a car that reached the finish line gets no further turn
+PASS  finishing order matches the order the cars crossed the line  [crossed=[5, 6, 4, 3, 2, 1] printed=[5, 6, 4, 3, 2, 1]]
+PASS  all 6 cars finished  [[5, 6, 4, 3, 2, 1]]
+PASS  every finishing row says position 100.0 and Finished
+PASS  winner is the first car in the finishing order  [('Porsche', 5)]
+PASS  program printed the successful-termination line
+PASS  independent model predicts the same finishing order  [model=[5, 6, 4, 3, 2, 1] program=[5, 6, 4, 3, 2, 1]]
+PASS  independent model predicts the same number of turns  [model=42 program=42]
+
+turns=42 cycles=10 finishing_order=[5, 6, 4, 3, 2, 1] winner=('Porsche', 5)
+turns per car: BMW=10, Mercedes=9, Ferrari=7, Lamborghini=6, Porsche=5, McLaren=5
+RESULT: ALL CHECKS PASSED

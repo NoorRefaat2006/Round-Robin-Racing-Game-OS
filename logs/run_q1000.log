@@ -1,0 +1,449 @@
+
+Enter Time Quantum (ms): 
+================================
+      ROUND ROBIN RACING GAME
+================================
+
+Number of Cars: 6
+Finish Line: 100 units
+Time Quantum: 1000.00 milliseconds
+
+===== Initial Cars Information =====
+
+Car ID: 1
+Name: BMW
+Position: 0
+Speed: 10
+Status: Waiting
+
+Car ID: 2
+Name: Mercedes
+Position: 0
+Speed: 12
+Status: Waiting
+
+Car ID: 3
+Name: Ferrari
+Position: 0
+Speed: 15
+Status: Waiting
+
+Car ID: 4
+Name: Lamborghini
+Position: 0
+Speed: 18
+Status: Waiting
+
+Car ID: 5
+Name: Porsche
+Position: 0
+Speed: 20
+Status: Waiting
+
+Car ID: 6
+Name: McLaren
+Position: 0
+Speed: 22
+Status: Waiting
+
+================================
+         Race is Ready!
+================================
+
+===== Live Race Progress =====
+Cycle 1 | Turn   1 | BMW          -> position 10.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=>                  ]     10.0   Waiting
+      2  Mercedes     [                    ]      0.0   Waiting
+      3  Ferrari      [                    ]      0.0   Waiting
+      4  Lamborghini  [                    ]      0.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   2 | Mercedes     -> position 12.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=>                  ]     10.0   Waiting
+  >   2  Mercedes     [=>                  ]     12.0   Waiting
+      3  Ferrari      [                    ]      0.0   Waiting
+      4  Lamborghini  [                    ]      0.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   3 | Ferrari      -> position 15.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=>                  ]     10.0   Waiting
+      2  Mercedes     [=>                  ]     12.0   Waiting
+  >   3  Ferrari      [==>                 ]     15.0   Waiting
+      4  Lamborghini  [                    ]      0.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   4 | Lamborghini  -> position 18.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=>                  ]     10.0   Waiting
+      2  Mercedes     [=>                  ]     12.0   Waiting
+      3  Ferrari      [==>                 ]     15.0   Waiting
+  >   4  Lamborghini  [==>                 ]     18.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   5 | Porsche      -> position 20.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=>                  ]     10.0   Waiting
+      2  Mercedes     [=>                  ]     12.0   Waiting
+      3  Ferrari      [==>                 ]     15.0   Waiting
+      4  Lamborghini  [==>                 ]     18.0   Waiting
+  >   5  Porsche      [===>                ]     20.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   6 | McLaren      -> position 22.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=>                  ]     10.0   Waiting
+      2  Mercedes     [=>                  ]     12.0   Waiting
+      3  Ferrari      [==>                 ]     15.0   Waiting
+      4  Lamborghini  [==>                 ]     18.0   Waiting
+      5  Porsche      [===>                ]     20.0   Waiting
+  >   6  McLaren      [===>                ]     22.0   Waiting
+
+Cycle 2 | Turn   7 | BMW          -> position 20.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [===>                ]     20.0   Waiting
+      2  Mercedes     [=>                  ]     12.0   Waiting
+      3  Ferrari      [==>                 ]     15.0   Waiting
+      4  Lamborghini  [==>                 ]     18.0   Waiting
+      5  Porsche      [===>                ]     20.0   Waiting
+      6  McLaren      [===>                ]     22.0   Waiting
+
+Cycle 2 | Turn   8 | Mercedes     -> position 24.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===>                ]     20.0   Waiting
+  >   2  Mercedes     [===>                ]     24.0   Waiting
+      3  Ferrari      [==>                 ]     15.0   Waiting
+      4  Lamborghini  [==>                 ]     18.0   Waiting
+      5  Porsche      [===>                ]     20.0   Waiting
+      6  McLaren      [===>                ]     22.0   Waiting
+
+Cycle 2 | Turn   9 | Ferrari      -> position 30.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===>                ]     20.0   Waiting
+      2  Mercedes     [===>                ]     24.0   Waiting
+  >   3  Ferrari      [=====>              ]     30.0   Waiting
+      4  Lamborghini  [==>                 ]     18.0   Waiting
+      5  Porsche      [===>                ]     20.0   Waiting
+      6  McLaren      [===>                ]     22.0   Waiting
+
+Cycle 2 | Turn  10 | Lamborghini  -> position 36.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===>                ]     20.0   Waiting
+      2  Mercedes     [===>                ]     24.0   Waiting
+      3  Ferrari      [=====>              ]     30.0   Waiting
+  >   4  Lamborghini  [======>             ]     36.0   Waiting
+      5  Porsche      [===>                ]     20.0   Waiting
+      6  McLaren      [===>                ]     22.0   Waiting
+
+Cycle 2 | Turn  11 | Porsche      -> position 40.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===>                ]     20.0   Waiting
+      2  Mercedes     [===>                ]     24.0   Waiting
+      3  Ferrari      [=====>              ]     30.0   Waiting
+      4  Lamborghini  [======>             ]     36.0   Waiting
+  >   5  Porsche      [=======>            ]     40.0   Waiting
+      6  McLaren      [===>                ]     22.0   Waiting
+
+Cycle 2 | Turn  12 | McLaren      -> position 44.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===>                ]     20.0   Waiting
+      2  Mercedes     [===>                ]     24.0   Waiting
+      3  Ferrari      [=====>              ]     30.0   Waiting
+      4  Lamborghini  [======>             ]     36.0   Waiting
+      5  Porsche      [=======>            ]     40.0   Waiting
+  >   6  McLaren      [=======>            ]     44.0   Waiting
+
+Cycle 3 | Turn  13 | BMW          -> position 30.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=====>              ]     30.0   Waiting
+      2  Mercedes     [===>                ]     24.0   Waiting
+      3  Ferrari      [=====>              ]     30.0   Waiting
+      4  Lamborghini  [======>             ]     36.0   Waiting
+      5  Porsche      [=======>            ]     40.0   Waiting
+      6  McLaren      [=======>            ]     44.0   Waiting
+
+Cycle 3 | Turn  14 | Mercedes     -> position 36.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=====>              ]     30.0   Waiting
+  >   2  Mercedes     [======>             ]     36.0   Waiting
+      3  Ferrari      [=====>              ]     30.0   Waiting
+      4  Lamborghini  [======>             ]     36.0   Waiting
+      5  Porsche      [=======>            ]     40.0   Waiting
+      6  McLaren      [=======>            ]     44.0   Waiting
+
+Cycle 3 | Turn  15 | Ferrari      -> position 45.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=====>              ]     30.0   Waiting
+      2  Mercedes     [======>             ]     36.0   Waiting
+  >   3  Ferrari      [========>           ]     45.0   Waiting
+      4  Lamborghini  [======>             ]     36.0   Waiting
+      5  Porsche      [=======>            ]     40.0   Waiting
+      6  McLaren      [=======>            ]     44.0   Waiting
+
+Cycle 3 | Turn  16 | Lamborghini  -> position 54.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=====>              ]     30.0   Waiting
+      2  Mercedes     [======>             ]     36.0   Waiting
+      3  Ferrari      [========>           ]     45.0   Waiting
+  >   4  Lamborghini  [=========>          ]     54.0   Waiting
+      5  Porsche      [=======>            ]     40.0   Waiting
+      6  McLaren      [=======>            ]     44.0   Waiting
+
+Cycle 3 | Turn  17 | Porsche      -> position 60.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=====>              ]     30.0   Waiting
+      2  Mercedes     [======>             ]     36.0   Waiting
+      3  Ferrari      [========>           ]     45.0   Waiting
+      4  Lamborghini  [=========>          ]     54.0   Waiting
+  >   5  Porsche      [===========>        ]     60.0   Waiting
+      6  McLaren      [=======>            ]     44.0   Waiting
+
+Cycle 3 | Turn  18 | McLaren      -> position 66.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=====>              ]     30.0   Waiting
+      2  Mercedes     [======>             ]     36.0   Waiting
+      3  Ferrari      [========>           ]     45.0   Waiting
+      4  Lamborghini  [=========>          ]     54.0   Waiting
+      5  Porsche      [===========>        ]     60.0   Waiting
+  >   6  McLaren      [============>       ]     66.0   Waiting
+
+Cycle 4 | Turn  19 | BMW          -> position 40.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=======>            ]     40.0   Waiting
+      2  Mercedes     [======>             ]     36.0   Waiting
+      3  Ferrari      [========>           ]     45.0   Waiting
+      4  Lamborghini  [=========>          ]     54.0   Waiting
+      5  Porsche      [===========>        ]     60.0   Waiting
+      6  McLaren      [============>       ]     66.0   Waiting
+
+Cycle 4 | Turn  20 | Mercedes     -> position 48.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=======>            ]     40.0   Waiting
+  >   2  Mercedes     [========>           ]     48.0   Waiting
+      3  Ferrari      [========>           ]     45.0   Waiting
+      4  Lamborghini  [=========>          ]     54.0   Waiting
+      5  Porsche      [===========>        ]     60.0   Waiting
+      6  McLaren      [============>       ]     66.0   Waiting
+
+Cycle 4 | Turn  21 | Ferrari      -> position 60.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=======>            ]     40.0   Waiting
+      2  Mercedes     [========>           ]     48.0   Waiting
+  >   3  Ferrari      [===========>        ]     60.0   Waiting
+      4  Lamborghini  [=========>          ]     54.0   Waiting
+      5  Porsche      [===========>        ]     60.0   Waiting
+      6  McLaren      [============>       ]     66.0   Waiting
+
+Cycle 4 | Turn  22 | Lamborghini  -> position 72.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=======>            ]     40.0   Waiting
+      2  Mercedes     [========>           ]     48.0   Waiting
+      3  Ferrari      [===========>        ]     60.0   Waiting
+  >   4  Lamborghini  [=============>      ]     72.0   Waiting
+      5  Porsche      [===========>        ]     60.0   Waiting
+      6  McLaren      [============>       ]     66.0   Waiting
+
+Cycle 4 | Turn  23 | Porsche      -> position 80.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=======>            ]     40.0   Waiting
+      2  Mercedes     [========>           ]     48.0   Waiting
+      3  Ferrari      [===========>        ]     60.0   Waiting
+      4  Lamborghini  [=============>      ]     72.0   Waiting
+  >   5  Porsche      [===============>    ]     80.0   Waiting
+      6  McLaren      [============>       ]     66.0   Waiting
+
+Cycle 4 | Turn  24 | McLaren      -> position 88.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=======>            ]     40.0   Waiting
+      2  Mercedes     [========>           ]     48.0   Waiting
+      3  Ferrari      [===========>        ]     60.0   Waiting
+      4  Lamborghini  [=============>      ]     72.0   Waiting
+      5  Porsche      [===============>    ]     80.0   Waiting
+  >   6  McLaren      [================>   ]     88.0   Waiting
+
+Cycle 5 | Turn  25 | BMW          -> position 50.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [========>           ]     48.0   Waiting
+      3  Ferrari      [===========>        ]     60.0   Waiting
+      4  Lamborghini  [=============>      ]     72.0   Waiting
+      5  Porsche      [===============>    ]     80.0   Waiting
+      6  McLaren      [================>   ]     88.0   Waiting
+
+Cycle 5 | Turn  26 | Mercedes     -> position 60.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+  >   2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [===========>        ]     60.0   Waiting
+      4  Lamborghini  [=============>      ]     72.0   Waiting
+      5  Porsche      [===============>    ]     80.0   Waiting
+      6  McLaren      [================>   ]     88.0   Waiting
+
+Cycle 5 | Turn  27 | Ferrari      -> position 75.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+  >   3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=============>      ]     72.0   Waiting
+      5  Porsche      [===============>    ]     80.0   Waiting
+      6  McLaren      [================>   ]     88.0   Waiting
+
+Cycle 5 | Turn  28 | Lamborghini  -> position 90.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+  >   4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===============>    ]     80.0   Waiting
+      6  McLaren      [================>   ]     88.0   Waiting
+
+Cycle 5 | Turn  29 | Porsche      -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+  >   5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [================>   ]     88.0   Waiting
+
+
+>>> WINNER: Porsche reached the finish line! <<<
+The remaining cars keep racing until all of them finish.
+Cycle 5 | Turn  30 | McLaren      -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+  >   6  McLaren      [===================#]    100.0   Finished
+
+Cycle 6 | Turn  31 | BMW          -> position 60.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [===========>        ]     60.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 6 | Turn  32 | Mercedes     -> position 72.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===========>        ]     60.0   Waiting
+  >   2  Mercedes     [=============>      ]     72.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 6 | Turn  33 | Ferrari      -> position 90.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===========>        ]     60.0   Waiting
+      2  Mercedes     [=============>      ]     72.0   Waiting
+  >   3  Ferrari      [=================>  ]     90.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 6 | Turn  34 | Lamborghini  -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===========>        ]     60.0   Waiting
+      2  Mercedes     [=============>      ]     72.0   Waiting
+      3  Ferrari      [=================>  ]     90.0   Waiting
+  >   4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 7 | Turn  35 | BMW          -> position 70.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=============>      ]     70.0   Waiting
+      2  Mercedes     [=============>      ]     72.0   Waiting
+      3  Ferrari      [=================>  ]     90.0   Waiting
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 7 | Turn  36 | Mercedes     -> position 84.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=============>      ]     70.0   Waiting
+  >   2  Mercedes     [===============>    ]     84.0   Waiting
+      3  Ferrari      [=================>  ]     90.0   Waiting
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 7 | Turn  37 | Ferrari      -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=============>      ]     70.0   Waiting
+      2  Mercedes     [===============>    ]     84.0   Waiting
+  >   3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 8 | Turn  38 | BMW          -> position 80.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [===============>    ]     80.0   Waiting
+      2  Mercedes     [===============>    ]     84.0   Waiting
+      3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 8 | Turn  39 | Mercedes     -> position 96.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===============>    ]     80.0   Waiting
+  >   2  Mercedes     [==================> ]     96.0   Waiting
+      3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 9 | Turn  40 | BMW          -> position 90.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=================>  ]     90.0   Waiting
+      2  Mercedes     [==================> ]     96.0   Waiting
+      3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 9 | Turn  41 | Mercedes     -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=================>  ]     90.0   Waiting
+  >   2  Mercedes     [===================#]    100.0   Finished
+      3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 10 | Turn  42 | BMW          -> position 100.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [===================#]    100.0   Finished
+      2  Mercedes     [===================#]    100.0   Finished
+      3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+
+================================
+          FINISHING ORDER
+================================
+1. Car ID: 5  Porsche      position 100.0  Finished
+2. Car ID: 6  McLaren      position 100.0  Finished
+3. Car ID: 4  Lamborghini  position 100.0  Finished
+4. Car ID: 3  Ferrari      position 100.0  Finished
+5. Car ID: 2  Mercedes     position 100.0  Finished
+6. Car ID: 1  BMW          position 100.0  Finished
+
+Winner: Porsche (Car ID: 5)
+Cars finished: 6 / 6
+
+Race program terminated successfully.

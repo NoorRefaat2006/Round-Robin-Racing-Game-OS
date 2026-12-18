@@ -1,0 +1,7 @@
+$ printf 'abc def' | timeout 3 ./racing_game; echo "exit code: $?  (124 = killed by timeout, the program never returned)"
+exit code: 124  (124 = killed by timeout, the program never returned)
+$ printf 'abc\n1000\n' | ./racing_game | head -3; echo "exit code: $?  (a newline after the bad token recovers normally)"
+
+Enter Time Quantum (ms): Invalid input! Enter a positive number: 
+================================
+exit code: 0  (a newline after the bad token recovers normally)

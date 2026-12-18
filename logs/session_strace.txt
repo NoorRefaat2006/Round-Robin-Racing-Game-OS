@@ -1,0 +1,15 @@
+$ printf '1000\n' > input.txt
+$ strace -f -e trace=clone,clone3,exit,exit_group -o strace.log ./racing_game < input.txt > /dev/null; echo "run exit code: $?"
+run exit code: 0
+$ echo -n "threads created by the program: "; grep -c "CLONE_THREAD" strace.log
+threads created by the program: 6
+$ echo "every exit call, in order (6 car threads, then the main thread):"
+every exit call, in order (6 car threads, then the main thread):
+$ grep -E "^[0-9]+ +(exit|exit_group)" strace.log
+5370  exit(0)                           = ?
+5371  exit(0)                           = ?
+5369  exit(0)                           = ?
+5368  exit(0)                           = ?
+5367  exit(0)                           = ?
+5366  exit(0 <unfinished ...>
+5365  exit_group(0)                     = ?

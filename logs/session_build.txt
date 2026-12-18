@@ -1,0 +1,5 @@
+$ gcc -Wall -Wextra -pthread *.c -o racing_game 2> build_warnings.txt; echo "build exit code: $?"
+build exit code: 0
+$ echo -n "warnings: "; grep -c "warning:" build_warnings.txt; echo -n "errors: "; grep -c "error:" build_warnings.txt
+warnings: 6
+errors: 0

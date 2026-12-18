@@ -1,0 +1,22 @@
+==================
+WARNING: ThreadSanitizer: data race (pid=1287)
+  Read of size 4 at 0x555555558014 by thread T2:
+    #0 worker control/race_control.c:6 (race_control+0x1283)
+
+  Previous write of size 4 at 0x555555558014 by thread T1:
+    #0 worker control/race_control.c:6 (race_control+0x12a7)
+
+  Location is global 'counter' of size 4 at 0x555555558014 (race_control+0x000000004014)
+
+  Thread T2 (tid=1290, running) created by main thread at:
+    #0 pthread_create ../../../../src/libsanitizer/tsan/tsan_interceptors_posix.cpp:969 (libtsan.so.0+0x605b8)
+    #1 main control/race_control.c:10 (race_control+0x1318)
+
+  Thread T1 (tid=1289, finished) created by main thread at:
+    #0 pthread_create ../../../../src/libsanitizer/tsan/tsan_interceptors_posix.cpp:969 (libtsan.so.0+0x605b8)
+    #1 main control/race_control.c:9 (race_control+0x12fe)
+
+SUMMARY: ThreadSanitizer: data race control/race_control.c:6 in worker
+==================
+ThreadSanitizer: reported 1 warnings
+counter = 200000

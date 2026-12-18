@@ -1,0 +1,21 @@
+5365  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f114fffc910, parent_tid=0x7f114fffc910, exit_signal=0, stack=0x7f114f7fc000, stack_size=0x7fff00, tls=0x7f114fffc640} => {parent_tid=[5366]}, 88) = 5366
+5365  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f114f7fb910, parent_tid=0x7f114f7fb910, exit_signal=0, stack=0x7f114effb000, stack_size=0x7fff00, tls=0x7f114f7fb640} => {parent_tid=[5367]}, 88) = 5367
+5365  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f114effa910, parent_tid=0x7f114effa910, exit_signal=0, stack=0x7f114e7fa000, stack_size=0x7fff00, tls=0x7f114effa640} => {parent_tid=[5368]}, 88) = 5368
+5365  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f114e7f9910, parent_tid=0x7f114e7f9910, exit_signal=0, stack=0x7f114dff9000, stack_size=0x7fff00, tls=0x7f114e7f9640} => {parent_tid=[5369]}, 88) = 5369
+5365  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f114dff8910, parent_tid=0x7f114dff8910, exit_signal=0, stack=0x7f114d7f8000, stack_size=0x7fff00, tls=0x7f114dff8640} => {parent_tid=[5370]}, 88) = 5370
+5365  clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f114d7f7910, parent_tid=0x7f114d7f7910, exit_signal=0, stack=0x7f114cff7000, stack_size=0x7fff00, tls=0x7f114d7f7640} => {parent_tid=[5371]}, 88) = 5371
+5370  exit(0)                           = ?
+5370  +++ exited with 0 +++
+5371  exit(0)                           = ?
+5371  +++ exited with 0 +++
+5369  exit(0)                           = ?
+5369  +++ exited with 0 +++
+5368  exit(0)                           = ?
+5368  +++ exited with 0 +++
+5367  exit(0)                           = ?
+5366  exit(0 <unfinished ...>
+5367  +++ exited with 0 +++
+5366  <... exit resumed>)               = ?
+5366  +++ exited with 0 +++
+5365  exit_group(0)                     = ?
+5365  +++ exited with 0 +++

@@ -1,0 +1,161 @@
+
+Enter Time Quantum (ms): 
+================================
+      ROUND ROBIN RACING GAME
+================================
+
+Number of Cars: 6
+Finish Line: 100 units
+Time Quantum: 5000.00 milliseconds
+
+===== Initial Cars Information =====
+
+Car ID: 1
+Name: BMW
+Position: 0
+Speed: 10
+Status: Waiting
+
+Car ID: 2
+Name: Mercedes
+Position: 0
+Speed: 12
+Status: Waiting
+
+Car ID: 3
+Name: Ferrari
+Position: 0
+Speed: 15
+Status: Waiting
+
+Car ID: 4
+Name: Lamborghini
+Position: 0
+Speed: 18
+Status: Waiting
+
+Car ID: 5
+Name: Porsche
+Position: 0
+Speed: 20
+Status: Waiting
+
+Car ID: 6
+Name: McLaren
+Position: 0
+Speed: 22
+Status: Waiting
+
+================================
+         Race is Ready!
+================================
+
+===== Live Race Progress =====
+Cycle 1 | Turn   1 | BMW          -> position 50.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [                    ]      0.0   Waiting
+      3  Ferrari      [                    ]      0.0   Waiting
+      4  Lamborghini  [                    ]      0.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   2 | Mercedes     -> position 60.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+  >   2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [                    ]      0.0   Waiting
+      4  Lamborghini  [                    ]      0.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   3 | Ferrari      -> position 75.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+  >   3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [                    ]      0.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   4 | Lamborghini  -> position 90.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+  >   4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [                    ]      0.0   Waiting
+      6  McLaren      [                    ]      0.0   Waiting
+
+Cycle 1 | Turn   5 | Porsche      -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+  >   5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [                    ]      0.0   Waiting
+
+
+>>> WINNER: Porsche reached the finish line! <<<
+The remaining cars keep racing until all of them finish.
+Cycle 1 | Turn   6 | McLaren      -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [=========>          ]     50.0   Waiting
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+  >   6  McLaren      [===================#]    100.0   Finished
+
+Cycle 2 | Turn   7 | BMW          -> position 100.0
+     ID  Car          Progress               Position   Status
+  >   1  BMW          [===================#]    100.0   Finished
+      2  Mercedes     [===========>        ]     60.0   Waiting
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 2 | Turn   8 | Mercedes     -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===================#]    100.0   Finished
+  >   2  Mercedes     [===================#]    100.0   Finished
+      3  Ferrari      [==============>     ]     75.0   Waiting
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 2 | Turn   9 | Ferrari      -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===================#]    100.0   Finished
+      2  Mercedes     [===================#]    100.0   Finished
+  >   3  Ferrari      [===================#]    100.0   Finished
+      4  Lamborghini  [=================>  ]     90.0   Waiting
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+Cycle 2 | Turn  10 | Lamborghini  -> position 100.0
+     ID  Car          Progress               Position   Status
+      1  BMW          [===================#]    100.0   Finished
+      2  Mercedes     [===================#]    100.0   Finished
+      3  Ferrari      [===================#]    100.0   Finished
+  >   4  Lamborghini  [===================#]    100.0   Finished
+      5  Porsche      [===================#]    100.0   Finished
+      6  McLaren      [===================#]    100.0   Finished
+
+
+================================
+          FINISHING ORDER
+================================
+1. Car ID: 5  Porsche      position 100.0  Finished
+2. Car ID: 6  McLaren      position 100.0  Finished
+3. Car ID: 1  BMW          position 100.0  Finished
+4. Car ID: 2  Mercedes     position 100.0  Finished
+5. Car ID: 3  Ferrari      position 100.0  Finished
+6. Car ID: 4  Lamborghini  position 100.0  Finished
+
+Winner: Porsche (Car ID: 5)
+Cars finished: 6 / 6
+
+Race program terminated successfully.

@@ -1,0 +1,17 @@
+$ gcc -fsanitize=thread -g -O1 -pthread *.c -o racing_game_tsan; echo "build exit code: $?"
+build exit code: 0
+$ printf '1000\n' | ./racing_game_tsan > tsan_q1000.log 2>&1; echo "exit code: $?"
+exit code: 0
+$ grep -c "WARNING: ThreadSanitizer" tsan_q1000.log
+0
+$ printf '250\n' | ./racing_game_tsan > tsan_q250.log 2>&1; echo "exit code: $?"
+exit code: 0
+$ grep -c "WARNING: ThreadSanitizer" tsan_q250.log
+0
+$ gcc -fsanitize=thread -g -O1 -pthread tests/tsan_control.c -o tests/tsan_control
+$ ./tests/tsan_control 2>&1 | head -5
+==================
+WARNING: ThreadSanitizer: data race (pid=5542)
+  Read of size 4 at 0x55784ead1014 by thread T2:
+    #0 worker tests/tsan_control.c:6 (tsan_control+0x1283)
+
