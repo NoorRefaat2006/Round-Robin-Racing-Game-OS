@@ -133,6 +133,12 @@ position += speed * (quantum / 1000.0);
 
 At a quantum of 1000 ms, BMW (speed 10) moves 10 units per turn and McLaren (speed 22) moves 22 units. At 250 ms they move 2.5 and 5.5. A larger quantum means fewer turns for the same track, and a whole race still finishes in a few milliseconds. See Known Issues.
 
+## Requirements
+
+- A C compiler with POSIX threads support, such as `gcc`
+- A Linux or macOS terminal; on Windows, use WSL
+- No external libraries are required
+
 ## How to Run
 
 ### Compile
