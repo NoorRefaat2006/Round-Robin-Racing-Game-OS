@@ -46,6 +46,15 @@ Each car is represented by its own thread. A scheduler (the main thread) gives e
 - Announces the winner when the first car reaches the finish line.
 - Continues until all cars finish, then releases all car threads.
 
+### Race Display and Results (Member 5)
+
+- `display.c` and `display.h` hold everything printed while the race runs and at the end.
+- `displayTurn()` prints the cycle number, the turn number, the car that just ran, and one row per car with a progress bar, its position and its status.
+- `displayWinner()` announces the first car that reaches the finish line.
+- `displayFinishingOrder()` prints the numbered finishing order.
+- `displayFinalResults()` prints the finishing order, the winner and how many cars finished.
+- These functions only read the shared data. The scheduler calls them while it already holds `race.mutex`, and `main` calls the final one after all threads are joined, so the module never takes a lock itself.
+
 ### Synchronization 
 
 - Use a mutex (`pthread_mutex_t`) to protect shared race data from concurrent access.
@@ -77,6 +86,10 @@ Round-Robin-Racing-Game/
 ├── car.h         # Car structure, race state, constants, and function declarations
 ├── scheduler.c   # Round Robin scheduler (runScheduler)
 ├── scheduler.h   # Scheduler declaration
+├── display.c     # Live race display, winner announcement, finishing order (Member 5)
+├── display.h     # Display module declarations
+├── TESTING-EVIDENCE.md  # The six integration test cases, with captured output (Member 6)
+├── screenshots/  # Terminal screenshots of the tests
 └── README.md
 ```
 
@@ -90,17 +103,40 @@ Round-Robin-Racing-Game/
 6. The scheduler skips finished cars and continues until all cars reach the finish line.
 7. When the race ends, the scheduler sets `raceOver` and wakes up any waiting car threads.
 8. `main` joins the car threads and destroys the synchronization resources.
+9. While the scheduler holds the lock, `displayTurn()` prints one frame per turn, so a frame always shows a consistent state of all six cars.
+10. After the threads are joined, `displayFinalResults()` prints the finishing order, the winner and the number of cars that finished.
 
 **Cycle** = one full pass over the cars.
 
 **Turn** = one car's single time slice.
+
+### Input format
+
+The program reads one number from standard input: the time quantum in milliseconds.
+
+- It must be a positive number. Integers and decimals are both accepted (`500`, `1000`, `12.5`).
+- `0`, negative numbers and text are rejected and the program asks again.
+- If the input ends before a valid number, the program stops with `Invalid or missing time quantum.`
+- To run it without typing, pass the number on one line: `printf '1000\n' | ./racing_game`.
+
+### How the time quantum is used
+
+The quantum is not wall-clock time; the program never sleeps. It sets how far a car travels during its turn:
+
+```c
+position += speed * (quantum / 1000.0);
+```
+
+At a quantum of 1000 ms, BMW (speed 10) moves 10 units per turn and McLaren (speed 22) moves 22 units. At 250 ms they move 2.5 and 5.5. A larger quantum means fewer turns for the same track, and a whole race still finishes in a few milliseconds. See Known Issues.
 
 ## How to Run
 
 ### Compile
 
 ```bash
-gcc -Wall -Wextra -pthread main.c car.c scheduler.c -o racing_game
+gcc -Wall -Wextra -pthread main.c car.c scheduler.c display.c -o racing_game
+# or, to pick up every source file in the folder:
+gcc -Wall -Wextra -pthread *.c -o racing_game
 ```
 
 ### Run
@@ -151,6 +187,46 @@ Finishing order: 5 6 4 3 2 1
 
 Porsche wins even though McLaren is faster because both finish during the same cycle, and Porsche is scheduled first in that cycle.
 
+The end of that run, as the program prints it now:
+
+```text
+================================
+          FINISHING ORDER
+================================
+1. Car ID: 5  Porsche      position 100.0  Finished
+2. Car ID: 6  McLaren      position 100.0  Finished
+3. Car ID: 4  Lamborghini  position 100.0  Finished
+4. Car ID: 3  Ferrari      position 100.0  Finished
+5. Car ID: 2  Mercedes     position 100.0  Finished
+6. Car ID: 1  BMW          position 100.0  Finished
+
+Winner: Porsche (Car ID: 5)
+Cars finished: 6 / 6
+
+Race program terminated successfully.
+```
+
+## Testing
+
+The six integration cases required by the brief were run on the current `main`, and each one was checked against captured output:
+
+| Test case | Result |
+|---|---|
+| Normal race, cyclic turn order | Pass |
+| Different time quantum (100 to 10000 ms) | Pass |
+| A car finishes early and is skipped afterwards | Pass |
+| Simultaneous access to shared data | Pass |
+| Race termination when the sixth car finishes | Pass |
+| Thread cleanup: six threads created and joined | Pass |
+
+The commands, the captured output, the screenshots and the two known issues are in `TESTING-EVIDENCE.md`.
+
+## Known Issues
+
+1. `getTimeQuantum()` in `car.c` loops forever when malformed input reaches the end of the input with no newline, because its clearing loop `while (getchar() != '\n');` never sees a newline. Input typed at the keyboard always ends with a newline and is handled correctly. A one line fix would be `while (!feof(stdin) && getchar() != '\n');`
+2. The time quantum is not wall-clock time. Movement is computed instantly from `speed * quantum / 1000`, so the quantum changes the distance covered per turn, not the time a turn takes.
+3. Six `-Wmissing-field-initializers` warnings come from `car.c`. The `thread` field is set by `pthread_create()` later, so they are harmless.
+
 ## Project Status
 
 ### Completed
@@ -169,6 +245,8 @@ Porsche wins even though McLaren is faster because both finish during the same c
 - [x] Handle race termination and waiting threads safely
 - [x] Join car threads before destroying synchronization resources
 - [x] Test different Time Quantum values and invalid inputs
+- [x] Live race display with progress bars, winner announcement and finishing order
+- [x] Integration test of the six required cases, with screenshots
 
 ## Team
 
