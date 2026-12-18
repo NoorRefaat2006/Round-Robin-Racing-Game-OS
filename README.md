@@ -90,8 +90,10 @@ Round-Robin-Racing-Game/
 │   ├── display.c     # Live race display, winner announcement, finishing order (Member 5)
 │   └── display.h     # Display module declarations
 ├── docs/         # Course report (PDF and DOCX) and the presentation
-├── TESTING-EVIDENCE.md  # The six integration test cases, with captured output (Member 6)
 ├── screenshots/  # Terminal screenshots of the tests
+├── tests/        # Test scripts used to check the runs (check_run.py, tsan_control.c)
+├── logs/         # Captured run logs and build output for every test
+├── TESTING-EVIDENCE.md  # The six integration test cases, with captured output (Member 6)
 └── README.md
 ```
 
@@ -221,7 +223,7 @@ The six integration cases required by the brief were run on the current `main`, 
 | Race termination when the sixth car finishes | Pass |
 | Thread cleanup: six threads created and joined | Pass |
 
-The commands, the captured output, the screenshots and the two known issues are in `TESTING-EVIDENCE.md`.
+The commands, the captured output, the screenshots and the three known issues are in `TESTING-EVIDENCE.md`.
 
 ## Known Issues
 
@@ -254,9 +256,9 @@ The commands, the captured output, the screenshots and the two known issues are 
 
 | **Member** | **Name** | **GitHub** | **Work package** |
 |---|---|---|---|
-| 1 | *Noor Refaat* | *@NoorRefaat2006* | Car Structure and Initialization |
-| 2 | *Salma Waleed* | *@SalmaWaleed-28* | Car Threads |
+| 1 | *Nour Refaat* | *@NoorRefaat2006* | Car Structure and Initialization |
+| 2 | *Salma Walid* | *@SalmaWaleed-28* | Car Threads |
 | 3 | *Rahma Ahmed* | *@ra3944944-crypto* | Round-Robin Scheduler |
-| 4 | *Heba Mohammed* | *@heba-mansour6* | Synchronization |
+| 4 | *Heba Mohammed Hamdi* | *@heba-mansour6* | Synchronization |
 | 5 | *Yomna Ayman* | *@yomna-0* | Race Display and Results |
 | 6 | *Malak Mahmoud* | *@malakmahmoud0006-cell* | Testing and Integration |
