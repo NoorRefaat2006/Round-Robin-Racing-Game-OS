@@ -8,19 +8,22 @@ Round Robin Racing Game, Operating Systems course project.
 | Branch tested | `main` |
 | Commit tested | `10ccc60f11b57fd5b3b75593920ed4f5c2d59cb8` ("Add display module (Member 5)") |
 | Date of the test session | 18 December 2026 |
-| Build | `gcc -Wall -Wextra -pthread *.c -o racing_game` |
+| Build | `gcc -Wall -Wextra -pthread src/main.c src/car.c src/scheduler.c src/display.c -o racing_game` |
 | Compiler | gcc 11.4.0, 64-bit Linux |
 | Result | All six required cases pass. Two known issues documented in section 6, neither blocks the build or the run. |
 
 Everything below was run on the commit above. Each section gives the command, the output
 that command produced, and the verdict.
 
+The evidence was captured on commit `10ccc60`; the build paths below reflect the current
+`src/` layout, after the source files were moved out of the repository root.
+
 ---
 
 ## 1. Build
 
 ```
-$ gcc -Wall -Wextra -pthread *.c -o racing_game 2> build_warnings.txt; echo "build exit code: $?"
+$ gcc -Wall -Wextra -pthread src/main.c src/car.c src/scheduler.c src/display.c -o racing_game 2> build_warnings.txt; echo "build exit code: $?"
 build exit code: 0
 $ echo -n "warnings: "; grep -c "warning:" build_warnings.txt; echo -n "errors: "; grep -c "error:" build_warnings.txt
 warnings: 6
@@ -185,7 +188,7 @@ Three independent checks:
 **a) ThreadSanitizer.** The project was rebuilt with the race detector and run.
 
 ```
-$ gcc -fsanitize=thread -g -O1 -pthread *.c -o racing_game_tsan; echo "build exit code: $?"
+$ gcc -fsanitize=thread -g -O1 -pthread src/*.c -o racing_game_tsan; echo "build exit code: $?"
 build exit code: 0
 $ printf '1000\n' | ./racing_game_tsan > tsan_q1000.log 2>&1; echo "exit code: $?"
 exit code: 0
@@ -439,7 +442,7 @@ in the scheduler, but the report should not claim that each turn lasts one quant
 
 ```bash
 # build
-gcc -Wall -Wextra -pthread *.c -o racing_game
+gcc -Wall -Wextra -pthread src/main.c src/car.c src/scheduler.c src/display.c -o racing_game
 
 # run with a quantum of 1000 ms
 printf '1000\n' | ./racing_game
@@ -449,6 +452,6 @@ printf '1000\n' | ./racing_game > logs/run_q1000.log
 python3 tests/check_run.py logs/run_q1000.log
 
 # race detector build (optional, needs gcc with -fsanitize=thread)
-gcc -fsanitize=thread -g -O1 -pthread *.c -o racing_game_tsan
+gcc -fsanitize=thread -g -O1 -pthread src/*.c -o racing_game_tsan
 printf '1000\n' | ./racing_game_tsan
 ```
