@@ -89,6 +89,7 @@ Round-Robin-Racing-Game/
 │   ├── scheduler.h   # Scheduler declaration
 │   ├── display.c     # Live race display, winner announcement, finishing order (Member 5)
 │   └── display.h     # Display module declarations
+├── bonus/        # Optional bonus version: weather thread, boost zones, random events
 ├── docs/         # Course report (PDF and DOCX) and the presentation
 ├── screenshots/  # Terminal screenshots of the tests
 ├── tests/        # Test scripts used to check the runs (check_run.py, tsan_control.c)
@@ -215,6 +216,12 @@ Cars finished: 6 / 6
 
 Race program terminated successfully.
 ```
+
+## Bonus Features
+
+The `bonus/` folder holds an optional version of the program that implements the bonus extensions from the brief: a separate Weather Update Thread, boost zones on the track, and random per-car events. It builds and runs on its own, and the bonus is switched on with `--bonus`.
+
+The main program in `src/` is unchanged, and the test evidence above still applies to it.
 
 ## Testing
 
