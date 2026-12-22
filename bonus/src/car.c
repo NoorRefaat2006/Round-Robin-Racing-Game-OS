@@ -168,8 +168,13 @@ void *carThread(void *arg) {
         int lostTurn = 0;
         double factor = bonusTurnFactor(car, &lostTurn);
 
-        /* Calculate movement using the time quantum */
-        car->position += car->speed * (race.quantum / 1000.0) * factor;
+        /* A breakdown costs the car this turn: it does not move at all.
+         * Checked before the movement line, so lostTurn actually stops it. */
+        if (!lostTurn) {
+
+            /* Calculate movement using the time quantum */
+            car->position += car->speed * (race.quantum / 1000.0) * factor;
+        }
 
         /* Check if the car reached the finish line */
         if (car->position >= FINISH_LINE) {
